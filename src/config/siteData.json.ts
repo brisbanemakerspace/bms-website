@@ -18,6 +18,7 @@ const siteData = {
   description:
     "BMS is Brisbane's friendliest community makerspace. We provide a collaborative environment for makers, hobbyists, and innovators to learn, create, and work on their projects with others.",
   location: "35 Balaclava St, Woolloongabba",
+  accessibility: "Accessibility note: our workshop is accessible by a short sloped driveway, with two car parks immediately in front of the venue. Operating a vehicle wheelchair lift will however require a street park, due to the angle of the driveway.",
 
   author: {
     name: "Brisbane Makerspace",

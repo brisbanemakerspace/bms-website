@@ -13,6 +13,7 @@ export interface SiteDataProps {
   description: string;
   location: string; // shortened physical address for the site
   address: string; // fuller street address (Visit page, event pages)
+  accessibility: string; // an accessibility note for the site
   // used for blog post / article metadata
   author: {
     name: string;
@@ -158,7 +159,6 @@ export interface WorkshopProps {
   coverHeading: string; // "What we'll cover…" / "What is included…"
   covers: readonly string[];
   closing: readonly string[]; // paragraphs after the list
-  accessibility: string;
   bookingId: string; // ClassBento booking-widget id
   unavailable?: boolean; // shows a "Currently unavailable" banner on the index card
 }

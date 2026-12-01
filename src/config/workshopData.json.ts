@@ -32,8 +32,6 @@ export const workshops = [
       "Laser cutting and engraving your own custom keychain to take home",
     ],
     closing: [],
-    accessibility:
-      "Accessibility note: unfortunately our workshop is only accessible via a set of stairs and is not wheelchair accessible.",
     bookingId: "qp2tum5nau",
   },
   {
@@ -61,8 +59,6 @@ export const workshops = [
       "A typical 3D printing workflow and live demo",
     ],
     closing: [],
-    accessibility:
-      "Accessibility note: unfortunately our workshop is only accessible via a set of stairs and is not wheelchair accessible.",
     bookingId: "2xetumtjau",
   },
   {
@@ -89,8 +85,6 @@ export const workshops = [
     closing: [
       "This workshop requires no prior knowledge or skills and is perfect for beginners who are interested in the laser cutting process. Everyone will take home their own one-of-a-kind LED lamp!",
     ],
-    accessibility:
-      "Accessibility note: unfortunately our workshop is only accessible via a set of stairs and is not wheelchair accessible.",
     bookingId: "vgytujujau",
   },
   {
@@ -112,8 +106,6 @@ export const workshops = [
     closing: [
       "This workshop requires no prior knowledge or skills and is perfect for beginners who are interested in the laser cutting process. Everyone will take home their own personalised laser cut clock; the perfect gift or addition to your home!",
     ],
-    accessibility:
-      "Accessibility note: unfortunately our workshop is only accessible via a set of stairs and is not wheelchair accessible.",
     bookingId: "rpxtqq5nau",
   },
   {
@@ -135,8 +127,6 @@ export const workshops = [
     closing: [
       "This workshop requires no prior knowledge or skills and is perfect for beginners who are interested in the laser cutting process. Everyone will take home their own personalised Valentine’s Day gift box full of delicious praline chocolates!",
     ],
-    accessibility:
-      "Accessibility note: unfortunately our workshop is only accessible via a set of stairs and is not wheelchair accessible.",
     bookingId: "rpxtqq5nau",
   },
   {
@@ -157,8 +147,6 @@ export const workshops = [
     closing: [
       "This workshop requires no prior knowledge or skills and is perfect for absolute beginners! The class also comes a set of FREE cross-stitching materials for you to take home at the end of the class.",
     ],
-    accessibility:
-      "Accessibility note: unfortunately our workshop is on the first floor and is only accessible via stairs. Due to the heritage and design of the building, it is infeasible to add a wheelchair lift, as much as we’d like to. We hope that in the future we can grow large enough to move into a bigger and more accessible building.",
     bookingId: "7v5f424fau",
   },
   {
@@ -182,8 +170,6 @@ export const workshops = [
     closing: [
       "Please note that the length of time this workshop takes varies depending on the number of people in your class and how much time you want to spend customising your robot. Typically classes take around 2 hours, but may run up to 3 hours in some cases.",
     ],
-    accessibility:
-      "Accessibility note: unfortunately our workshop is only accessible via a set of stairs and is not wheelchair accessible.",
     bookingId: "r78fd244au",
   },
 ] satisfies readonly WorkshopProps[];
